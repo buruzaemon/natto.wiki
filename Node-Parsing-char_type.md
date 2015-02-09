@@ -39,7 +39,7 @@ An example
     。      記号    3
     EOS
 
-It was discovered empirically that the `char_type` values map to the corresponding index order as defined at the top of `char.def`. No other documentation from MeCab can be found for `char_type` 文字種定義. c.f. this [blog page (日本語)](http://d.hatena.ne.jp/NE555/20120107)
+It was discovered empirically that the `char_type` values map to the corresponding index order as defined at the top of `char.def`. No other documentation from MeCab can be found for `char_type` 文字種定義. c.f. this [blog page (日本語)](http://d.hatena.ne.jp/NE555/20120107).
 
 
 ----
