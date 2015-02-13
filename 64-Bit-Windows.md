@@ -51,7 +51,7 @@ This is a bit involved, but stick with me.
         after:   case 'L': *os << (unsigned int)lattice->size(); break;
                                    ^^^^^^^^^^^^
 
-7. Patch for `src\util.h`:
+7. Patch for `src\utils.h`:
 
         # line 27, comment out unnecessary typedef for uint32_t
         
