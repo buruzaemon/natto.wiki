@@ -1,7 +1,7 @@
 Building libmecab.dll on 64-bit Windows
 ===============================
 
-The stock [32-bit build of mecab for Windows](http://code.google.com/p/mecab/downloads/detail?name=mecab-0.996.exe&can=2&q=) works fine when using a 32-bit build of Ruby for Windows.
+The stock 32-bit build of mecab for Windows works fine when using a 32-bit build of Ruby for Windows.
 
 But you may encounter problems as soon as you try using a 64-bit Windows Ruby with MeCab.
 
@@ -31,7 +31,7 @@ This is a bit involved, but stick with me.
 
 2. Install [Microsoft Windows SDK for Windows 7 and .NET Framework 3.5 SP1](http://www.microsoft.com/en-us/download/confirmation.aspx?id=3138).
 
-3. Get the [MeCab 0.996 source code](http://code.google.com/p/mecab/downloads/detail?name=mecab-0.996.tar.gz&can=2&q=) (mecab-0.996.tar.gz).
+3. Get the [MeCab 0.996 source code](http://taku910.github.io/mecab/#download) (mecab-0.996.tar.gz).
 
 4. Untar mecab-0.996.tar.gz, and cd into `mecab-0.996\src`.
 
