@@ -1,7 +1,7 @@
 # What is natto? #
 
 natto combines the [Ruby programming language](http://www.ruby-lang.org/) with 
-[MeCab](http://code.google.com/p/mecab/), the part-of-speech and morphological analyzer for the Japanese language.
+[MeCab](http://taku910.github.io/mecab/), the part-of-speech and morphological analyzer for the Japanese language.
 
 * natto is a gem bridging Ruby and MeCab using FFI (foreign function interface)
 * No compiler is necessary, as natto is _not_ a C extension
