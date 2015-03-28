@@ -2,8 +2,8 @@
 
 natto requires the following:
 
-* [MeCab 0.996](http://code.google.com/p/mecab/downloads/list)
-* A system dictionary, like [mecab-ipadic](https://mecab.googlecode.com/files/mecab-ipadic-2.7.0-20070801.tar.gz) or [mecab-jumandic](https://mecab.googlecode.com/files/mecab-jumandic-5.1-20070304.tar.gz)
+* [MeCab 0.996](http://taku910.github.io/mecab/#download)
+* A system dictionary, like mecab-ipadic (recommended) or mecab-jumandic
 * Ruby 1.9 or greater
 * [ffi](http://rubygems.org/gems/ffi) rubygem
 
@@ -50,7 +50,7 @@ On FreeBSD, you can install as a package or compile from ports::
 
 ### Installing MeCab on Windows ###
 
-On Windows, you only need the [mecab-win installer](https://code.google.com/p/mecab/downloads/detail?name=mecab-0.996.exe). This includes the `mecab-ipadic` dictionary.
+On Windows, you only need the [mecab-win installer](http://taku910.github.io/mecab/#install-windows). This includes the `mecab-ipadic` dictionary.
 
 If you are on a 64-bit Windows and you use a 64-bit Ruby or JRuby, then you might want to [build a 64-bit version of libmecab.dll](64-Bit-Windows).
 
