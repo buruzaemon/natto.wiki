@@ -78,7 +78,7 @@ POS, Sub-Class 1, Sub-Class 2, and Sub-Class 3 values refer to the part-of-speec
 | noun | adverbial |*|*|67|
 | adnominal |*|*|*|68|
 
-For further details, please refer to this resource on [MeCab 品詞IDの定義](http://mecab.googlecode.com/svn/trunk/mecab/doc/posid.html), and also this page on [IPA POS codes in Japanese and English](http://sourceforge.jp/projects/ipadic/document/postag.txt/ja/1/postag.txt/?printable=1).
+For further details, please refer to this resource on [MeCab 品詞IDの定義](http://taku910.github.io/mecab/posid.html), and also this page on [IPA POS codes in Japanese and English](http://sourceforge.jp/projects/ipadic/document/postag.txt/ja/1/postag.txt/?printable=1).
 
 
 ----
