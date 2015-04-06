@@ -19,6 +19,7 @@ Here are some simple examples for using `Natto::MeCab`:
 3. [N-Best 読み](N-Best-読み): Obtain the 2 best probable readings for a list of kanji
 4. [振り仮名変換](振り仮名変換): Converting kanji in text to furigana
 5. [出力フォーマットの指定](出力フォーマットの指定): User-defined Output Formatting
+6. [制約付き解析(部分解析)](制約付き解析): Constraint Parsing (Partial Parsing)
 
 
 ----
