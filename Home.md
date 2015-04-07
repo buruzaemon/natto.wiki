@@ -19,6 +19,7 @@ natto combines the [Ruby programming language](http://www.ruby-lang.org/) with
     3. [N-Best 読み](N-Best-読み)
     4. [振り仮名変換](振り仮名変換)
     5. [出力フォーマットの指定](出力フォーマットの指定)
+    6. [制約付き解析(部分解析)](制約付き解析)
 4. [Why Even Bother?](Why-Even-Bother)
 
 ## Appendices ##
