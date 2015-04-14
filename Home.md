@@ -1,13 +1,14 @@
 # What is natto? #
 
-natto combines the [Ruby programming language](http://www.ruby-lang.org/) with 
-[MeCab](http://taku910.github.io/mecab/), the part-of-speech and morphological analyzer for the Japanese language.
+A gem leveraging FFI (foreign function interface), natto combines the
+[Ruby programming language](http://www.ruby-lang.org/) with 
+[MeCab](http://taku910.github.io/mecab/), the part-of-speech
+and morphological analyzer for the Japanese language.
 
-* natto is a gem bridging Ruby and MeCab using FFI (foreign function interface)
-* No compiler is necessary, as natto is _not_ a C extension
-* It will run on CRuby (mri/yarv) and JRuby (jvm) equally well
-* It will work with MeCab installations on Windows, Unix/Linux or Mac OS
-* natto provides a naturally Ruby-esque interface to MeCab.
+-  natto provides a naturally Ruby-esque interface to MeCab.
+-  It runs on both CRuby (mri/yarv) and JRuby (jvm).
+-  It works with MeCab installations on Windows, Unix/Linux and OS X.
+-  No compiler is necessary, as natto is _not_ a C extension.
 
 ## Wiki Pages ##
 
