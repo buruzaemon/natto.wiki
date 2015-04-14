@@ -22,11 +22,13 @@ Using `Natto::MeCab`, there are a few ways to tokenize a sentence, such as using
              @version=0.996>
 
         puts nm.parse(text)
-        卓球 に 人生 かける なんて 、 気味悪い です 。 
+        卓球 に 人生 かける なんて 、 気味悪い です 。   
 
 
+    However, the result of `parse` is a String, which you would then have to split.
 
-2. Alternately, a one-liner with `enum_parse` will do the same thing:
+
+2. Alternately, a one-liner with `enum_parse` to extract the `surface` value for each MeCab node will do the same thing much more efficiently:
 
         nm = Natto::MeCab.new
 
