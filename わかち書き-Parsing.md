@@ -26,21 +26,7 @@ Using `Natto::MeCab`, there are a few ways to tokenize a sentence, such as using
 
 
 
-2. Similar results without `-Owakati` can be obtained by using passing a block to `parse`:
-
-        nm = Natto::MeCab.new
-
-        morphemes = []
-
-        nm.parse(text) do |n| 
-          morphemes << n.surface if n.is_nor?
-        end
-
-        morphemes
-        => ["卓球", "に", "人生", "かける", "なんて", "、", "気味悪い", "です", "。"]
-
-
-3. Alternately, a one-liner with `enum_parse` will do the same thing:
+2. Alternately, a one-liner with `enum_parse` will do the same thing:
 
         nm = Natto::MeCab.new
 
