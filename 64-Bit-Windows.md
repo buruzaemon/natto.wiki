@@ -30,8 +30,6 @@ This is a bit involved, but stick with me.
 
 1. Download the [Visual Studio 2015 Community Edition](https://www.visualstudio.com/en-us/downloads/download-visual-studio-vs.aspx). During installation, select the Custom option to install Visual C++ (under Programming Languages).
 
-1. Download and install [Microsoft Windows SDK for Windows 7 and .NET Framework 4](https://www.microsoft.com/en-us/download/details.aspx?id=8279).
-
 1. If you haven't done so already, download and install the [MeCab Binary package for MS-Windows](http://taku910.github.io/mecab/#download). This will also install the required `mecab-ipadic` system dictionary.
 
 1. Download the MeCab source [mecab-0.996.tar.gz](http://taku910.github.io/mecab/#download). Save to some temporary working folder, for example `C:\temp\MeCab`.
