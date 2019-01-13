@@ -12,12 +12,6 @@ This will automatically install the `ffi` rubygem as a dependency, which is what
 
 However, if you are using a CRuby on Windows, then you will first need to install the [RubyInstaller Development Kit (DevKit)](https://github.com/oneclick/rubyinstaller/wiki/Development-Kit), which is a MSYS/MinGW based toolkit that enables your Windows Ruby installation to build many of the native C/C++ extensions available, including `ffi`.
 
-1. Download the latest releases for RubyInstaller for Windows platforms and the corresponding DevKit from the [RubyInstaller for Windows downloads page](http://rubyinstaller.org/downloads/)
-2. After installing RubyInstaller for Windows, double-click on the DevKit-tdm installer `.exe`, and expand the contents to an appropriate location, for example `C:\devkit`.
-3. Open a command window under `C:\devkit`, and execute: `ruby dk.rb init`. This will locate all known ruby installations, and add them to `C:\devkit\config.yml`.
-4. Next, execute: `ruby dk.rb install`, which will add the DevKit to all of the installed rubies listed in your `C:\devkit\config.yml`.
-5. Now you should be able to install and build the `ffi` rubygem correctly on your Windows-installed ruby, so you can install `natto` with: `gem install natto`.
-
 ### Automatic Configuration ###
 
 As long as the `mecab` (and `mecab-config` for \*nix and Mac OS) executables are on your `PATH`, `natto` should not require any explicit configuration. 
